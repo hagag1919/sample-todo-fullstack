@@ -13,20 +13,6 @@
 
 </div>
 
----
-
-## 🚀 Quick Start with Docker
-
-```bash
-# One command to run everything!
-docker-compose up -d
-
-# Access at http://localhost
-```
-
-📖 **[Full Docker Documentation →](README.DOCKER.md)**
-
----
 
 ## 📸 Screenshots
 
