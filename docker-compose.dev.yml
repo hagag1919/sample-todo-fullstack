@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # MySQL Database for Development
+  db:
+    image: mysql:8.0
+    container_name: todo-mysql-dev
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456
+      MYSQL_DATABASE: todo_app
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_dev_data:/var/lib/mysql
+    networks:
+      - todo-network
+
+networks:
+  todo-network:
+    driver: bridge
+
+volumes:
+  mysql_dev_data:
+    driver: local

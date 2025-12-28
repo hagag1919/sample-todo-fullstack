@@ -1,0 +1,29 @@
+node_modules/
+.DS_Store
+*.log
+
+# Environment files (never commit real credentials)
+.env
+.env.local
+.env.*.local
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
